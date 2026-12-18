@@ -1,109 +1,106 @@
-# 👋 Hi, I'm Sai Khandare
+# Sai Khandare
 
-\<h2 align="center">Aspiring Full Stack + AI Developer\</h2>
+### SOFTWARE ENGINEER | FULL STACK DEVELOPER | BACKEND ENGINEERING
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+Modern+Web+Applications;Learning+Backend+Development;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=Building+Modern+Web+Applications;Learning+Backend+Development;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Projects)" />
-\</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/sai3khandare2009-art](https://github.com/sai3khandare2009-art)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=sai3khandare2009-art&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=sai3khandare2009-art\&label=Profile%20Views\&color=0e75b6\&style=flat)" />
-&#x20; \</a>
-\</p>
+
+**Building Scalable Applications | Engineering Reliable Systems | Solving Real-World Problems**
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I'm a Computer Engineering student passionate about **Full Stack Development, Backend Engineering, and Artificial Intelligence**.
+I am a Computer Engineering student at **Sandip Polytechnic**, focused on Software Engineering, Full Stack Development, and Backend Engineering.
 
-I enjoy building modern web applications, exploring new technologies, and solving real-world problems through programming.
+I am passionate about designing efficient applications, developing reliable backend systems, and understanding the architecture behind modern software solutions.
 
-- 🎓 Computer Engineering Student at Sandip Polytechnic.
-- 💻 Interested in Full Stack Web Development.
-- 🤖 Exploring AI and Machine Learning.
-- 🌱 Currently learning React, Node.js, Express.js and backend development.
-- 🚀 Building practical projects to improve my development skills.
+My objective is to develop strong engineering fundamentals, master modern development technologies, and build reliable software that addresses real-world challenges.
 
 ---
 
-## 🎯 Current Focus
+## Current Focus
 
-- Building responsive web applications using React.
-- Developing backend applications using Node.js and Express.js.
-- Learning REST APIs and database integration.
-- Exploring AI integration into web applications.
-- Improving problem-solving and software development skills.
+- Developing modern web applications using React.js.
+- Building backend systems using Node.js and Express.js.
+- Designing and integrating RESTful APIs.
+- Working with MongoDB and relational databases.
+- Understanding software architecture and system design.
+- Strengthening Data Structures, Algorithms, and problem-solving skills.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Expertise
 
 **Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" />
-\</p>
+`C` `C++` `Python` `JavaScript`
 
 **Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react](https://skillicons.dev/icons?i=html,css,bootstrap,react)" />
-\</p>
+`HTML5` `CSS3` `Bootstrap` `React.js`
 
-**Backend & Database**
+**Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)" />
-\</p>
+`Node.js` `Express.js` `REST APIs`
 
-**Tools & Platforms**
+**Database Technologies**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,qt](https://skillicons.dev/icons?i=git,github,vscode,qt)" />
-\</p>
+`MongoDB` `MySQL` `PL/SQL`
+
+**Development Tools**
+
+`Git` `GitHub` `VS Code` `Qt Creator`
 
 ---
 
-## ⭐ Featured Projects
+## Featured Projects
 
-### 🚀 TenSport – Sports E-Commerce Website
+### TenSport – Sports E-Commerce Platform
 
-**HTML • CSS • JavaScript**
+**Technologies:** HTML | CSS | JavaScript
 
 - Developed a responsive sports jersey e-commerce website.
-- Created a modern shopping interface.
-- Implemented a login interface with mobile number input.
+- Designed an interactive shopping interface.
+- Implemented login interface and navigation.
+- Focused on responsive design and user experience.
 
-### 📚 Library Management System
+###
 
-**Programming • Database Concepts**
+### Library Management System
 
-- Developed a library management application.
-- Organized library records and information.
+**Technologies:** Programming | Database Concepts
+
+- Developed an application for managing library records.
+- Organized library information and records.
 - Applied programming concepts to manage library data.
 
 ###
 
 ---
 
-## 📊 GitHub Statistics
+## Engineering Interests
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sai3khandare2009-art&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=sai3khandare2009-art\&show_icons=true\&theme=transparent\&hide_border=true)" width="48%" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sai3khandare2009-art&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sai3khandare2009-art\&layout=compact\&theme=transparent\&hide_border=true)" width="48%" /> \</p>
-
----
-
-## 🤝 Let's Connect
-
-\<p>
-&#x20; \<a href="[https://github.com/sai3khandare2009-art](https://github.com/sai3khandare2009-art)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+- Full Stack Application Development
+- Backend Architecture and API Development
+- Database Design and Management
+- Software Engineering Principles
+- System Design and Scalability
+- Data Structures and Algorithms
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 Learn • Build • Innovate • Repeat 🚀\</b>
-\</p>
+## GitHub Statistics
+
+
+
+
+
+---
+
+## Professional Objective
+
+To become a highly skilled Software Engineer specializing in Full Stack Development and Backend Engineering, with the ability to architect, develop, and maintain scalable and reliable software applications.
+
+---
+
+**Engineering Excellence | Continuous Learning | Building for Impact**
