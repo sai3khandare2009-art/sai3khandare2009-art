@@ -2,8 +2,6 @@
 
 ### SOFTWARE ENGINEER | FULL STACK DEVELOPER | BACKEND ENGINEERING
 
-
-
 **Building Scalable Applications | Engineering Reliable Systems | Solving Real-World Problems**
 
 ---
@@ -52,10 +50,37 @@ My objective is to develop strong engineering fundamentals, master modern develo
 `Git` `GitHub` `VS Code` `Qt Creator`
 
 ---
+## Professional Experience
+
+### Web Development Intern | IntelleQAcademy
+
+**Industry:** EdTech | Technical Training | Software Development
+
+- Working towards developing practical web development skills through project-based learning.
+- Exploring frontend and backend development concepts.
+- Gaining exposure to REST APIs, databases, and modern web technologies.
+- Strengthening programming, debugging, and problem-solving skills.
+- Learning software development practices and application development workflows.
+
+**Company Website:** https://www.intelleqacademy.com/
+
 
 ## Featured Projects
 
-### TenSport – Sports E-Commerce Platform
+### 1. WorkflowX Engine – Workflow Execution System
+
+**Technologies:** Node.js | Express.js | MongoDB | Mongoose | JWT
+
+- Developed a backend workflow execution system with MongoDB integration.
+- Built RESTful APIs for creating, retrieving, updating, and deleting workflows.
+- Implemented JWT-based authentication and tenant-scoped data access.
+- Developed sequential workflow execution with retry and delay handling.
+- Implemented execution history tracking.
+- Designed Saga-style compensation logic to reverse completed operations when a workflow fails.
+
+**Repository:** [WorkflowX Engine](https://github.com/Sameer07-web/workflowx-engine)
+
+### 2. TenSport – Sports E-Commerce Platform
 
 **Technologies:** HTML | CSS | JavaScript
 
@@ -64,9 +89,7 @@ My objective is to develop strong engineering fundamentals, master modern develo
 - Implemented login interface and navigation.
 - Focused on responsive design and user experience.
 
-###
-
-### Library Management System
+### 3. Library Management System
 
 **Technologies:** Programming | Database Concepts
 
@@ -74,7 +97,14 @@ My objective is to develop strong engineering fundamentals, master modern develo
 - Organized library information and records.
 - Applied programming concepts to manage library data.
 
-###
+### 4. Expense Tracker – Desktop Application
+
+**Technologies:** C++ | Qt Creator | Database Concepts
+
+- Designed a desktop expense management application.
+- Created an interface for recording daily expenses.
+- Planned expense history and daily spending limit features.
+- Focused on organizing and managing financial records.
 
 ---
 
@@ -91,9 +121,7 @@ My objective is to develop strong engineering fundamentals, master modern develo
 
 ## GitHub Statistics
 
-
-
-
+<!-- GitHub contribution and statistics cards -->
 
 ---
 
